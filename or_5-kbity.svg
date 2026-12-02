@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="kbity.svg"
+   sodipodi:docname="or_5-kbity.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -26,14 +26,14 @@
      inkscape:document-units="mm"
      showgrid="true"
      inkscape:zoom="1.9803536"
-     inkscape:cx="67.917163"
+     inkscape:cx="67.917164"
      inkscape:cy="113.11111"
      inkscape:window-width="1534"
      inkscape:window-height="939"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1">
+     inkscape:current-layer="layer2">
     <inkscape:grid
        id="grid1"
        units="mm"
@@ -118,10 +118,10 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter28"
-       x="-0.076117787"
-       y="-0.13195321"
-       width="1.1522356"
-       height="1.2639111">
+       x="-0.084138299"
+       y="-0.14585631"
+       width="1.1682766"
+       height="1.2917185">
       <feGaussianBlur
          inkscape:collect="always"
          stdDeviation="0.74929404"
@@ -301,7 +301,7 @@
        id="use27"
        inkscape:label="clone_kibty"
        transform="matrix(0.97153478,0,0,0.97153478,-66.01022,43.697712)"
-       style="fill:none;stroke:#000000;stroke-width:2.26445831;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter28)" />
+       style="fill:none;stroke:#000000;stroke-width:2.88203784;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter28)" />
     <use
        x="0"
        y="0"
@@ -309,7 +309,7 @@
        id="use28"
        inkscape:label="clone_kibty"
        transform="matrix(0.97153478,0,0,0.97153478,-66.01022,43.697712)"
-       style="fill:none;stroke:#ff0000;stroke-width:0.51464961;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round" />
+       style="fill:none;stroke:#ff0000;stroke-width:1.02929923;stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round" />
   </g>
   <path
      d="M 27.50013,0 A 27.499996,27.499996 0 0 0 0,27.50013 27.499996,27.499996 0 0 0 27.50013,54.999744 27.499996,27.499996 0 0 0 54.999744,27.50013 27.499996,27.499996 0 0 0 27.50013,0 Z m 0,5.4999227 A 22,22 0 0 1 49.499821,27.50013 22,22 0 0 1 27.50013,49.499821 22,22 0 0 1 5.4999227,27.50013 22,22 0 0 1 27.50013,5.4999227 Z"
