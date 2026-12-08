@@ -25,15 +25,15 @@
      inkscape:deskcolor="#1f1f1f"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="2.8545788"
-     inkscape:cx="78.645579"
-     inkscape:cy="76.718849"
+     inkscape:zoom="2.6315648"
+     inkscape:cx="108.49058"
+     inkscape:cy="129.9607"
      inkscape:window-width="1534"
      inkscape:window-height="939"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1">
+     inkscape:current-layer="g3">
     <inkscape:grid
        id="grid1"
        units="mm"
@@ -242,6 +242,19 @@
          stdDeviation="0.22835168"
          id="feGaussianBlur32" />
     </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter5"
+       x="-0.13583685"
+       y="-0.080023765"
+       width="1.2159942"
+       height="1.1600125">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.14450253"
+         id="feGaussianBlur5" />
+    </filter>
   </defs>
   <rect
      style="display:inline;opacity:1;fill:#ffccaa;stroke:none;stroke-width:1;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"
@@ -267,6 +280,12 @@
        id="g2"
        inkscape:label="base"
        style="stroke-width:1.7;stroke-dasharray:none">
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path2"
+         id="use5"
+         style="mix-blend-mode:normal;fill:none;stroke:#ff867f;stroke-width:2.5;stroke-dasharray:none;stroke-opacity:1;filter:url(#filter5)" />
       <path
          style="display:inline;paint-order:stroke markers fill"
          d="m 27.499999,-34.921584 c -2.249999,-1.706448 -2.297763,-1.69036 -4.238873,-1.379935 -3.398078,0.543426 -6.761127,6.05152 -9.511127,8.80152 2.75,5.5 8.25,11 13.75,11"
@@ -311,7 +330,7 @@
        id="g15"
        inkscape:label="second_split">
       <path
-         style="opacity:1;fill:url(#radialGradient15);fill-opacity:1;stroke:#cb1f1f;stroke-width:0;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+         style="display:none;opacity:1;fill:url(#radialGradient15);fill-opacity:1;stroke:#cb1f1f;stroke-width:0;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
          d="m 27.499998,-28.472287 c 0,0 -0.742322,0.16041 -0.885926,-0.988556 -0.143604,-1.148966 0.885926,-0.693177 -0.406373,-2.610438 -1.292299,-1.917261 -7.490482,-0.08368 -7.490482,-0.08368 0,0 3.430928,-3.800174 8.204662,-3.202318 1.803656,0.225887 0.656239,0 0.656239,0"
          id="path13"
          sodipodi:nodetypes="csscsc" />
@@ -325,7 +344,7 @@
          y="0"
          xlink:href="#path2"
          id="use6"
-         style="stroke-width:1.5;stroke-dasharray:none;fill:none;stroke:#ff9880;stroke-opacity:1;stroke-linecap:square;stroke-linejoin:miter;paint-order:stroke markers fill;stroke-miterlimit:4" />
+         style="stroke-width:1.7;stroke-dasharray:none;fill:none;stroke:#ff867f;stroke-opacity:1;stroke-linecap:round;stroke-linejoin:miter;paint-order:stroke markers fill;stroke-miterlimit:4" />
     </g>
     <use
        x="0"
