@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="55mm"
+   height="55mm"
+   viewBox="0 0 55 55"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="0_WIP_tummy_ache.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#333333"
+     bordercolor="#dfdfdf"
+     borderopacity="0.24705882"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#1f1f1f"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="2.6357036"
+     inkscape:cx="87.832334"
+     inkscape:cy="99.404197"
+     inkscape:window-width="1534"
+     inkscape:window-height="939"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="2.7500001"
+       spacingy="2.7500001"
+       empcolor="#000000"
+       empopacity="0.30196078"
+       color="#000000"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true"
+       dotted="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <rect
+       x="41.574802"
+       y="114.3307"
+       width="139.37342"
+       height="59.405236"
+       id="rect12" />
+    <rect
+       x="62.362202"
+       y="83.149603"
+       width="176.69291"
+       height="135.11811"
+       id="rect11" />
+    <rect
+       x="20.787401"
+       y="-41.574802"
+       width="166.29921"
+       height="176.69291"
+       id="rect10" />
+    <rect
+       x="10.3937"
+       y="10.3937"
+       width="189.56734"
+       height="133.31799"
+       id="rect9" />
+  </defs>
+  <rect
+     style="display:inline;opacity:1;fill:#999999;stroke:none;stroke-width:1;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"
+     id="rect8"
+     width="54.999996"
+     height="54.999996"
+     x="0"
+     y="0"
+     sodipodi:insensitive="true" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1"
+       inkscape:label="base_text"
+       style="display:inline">
+      <path
+         style="baseline-shift:baseline;display:none;overflow:visible;opacity:1;vector-effect:none;stroke-width:1.5427;stroke-linejoin:round;paint-order:stroke markers fill;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 12.796201,43.319254 c 8.734083,8.117098 22.406739,7.617068 30.524312,-1.116319 8.117573,-8.733387 7.617366,-22.405094 -1.116715,-30.52219 C 33.469716,3.5636482 19.79706,4.0636781 11.679487,12.797065 3.5619139,21.530452 4.0621206,35.202158 12.796201,43.319254 Z m 0.525136,-0.564973 C 4.8926141,34.920973 4.4107363,21.750222 12.244505,13.322169 20.078273,4.8941167 33.249939,4.4124095 41.678662,12.245718 c 8.428723,7.833309 8.9106,21.004059 1.076832,29.432112 -7.833768,8.428053 -21.005433,8.909762 -29.434157,1.076451 z"
+         id="path9" />
+      <circle
+         style="display:none;opacity:1;fill:none;stroke:#000000;stroke-width:0.487257;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"
+         id="path12"
+         cx="-34.855446"
+         cy="-17.251015"
+         r="15.160999"
+         transform="rotate(-161.3322)" />
+      <text
+         xml:space="preserve"
+         id="text10"
+         style="font-style:italic;font-variant:normal;font-weight:500;font-stretch:normal;font-size:9.87777px;line-height:1.1;font-family:Z003;-inkscape-font-specification:'Z003 Medium Italic';letter-spacing:-0.79375px;writing-mode:lr-tb;direction:ltr;white-space:pre;display:inline;opacity:1;fill:#000000;stroke:none;stroke-width:1.88976;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"><textPath
+           xlink:href="#path12"
+           id="textPath13">Tummy ache</textPath></text>
+      <text
+         xml:space="preserve"
+         id="text11"
+         style="font-weight:500;font-size:9.87777px;line-height:1.1;font-family:Z003;-inkscape-font-specification:'Z003 Medium Italic';letter-spacing:0.264583px;writing-mode:lr-tb;direction:ltr;white-space:pre;display:inline;opacity:1;fill:#000000;stroke:none;stroke-width:1.88976;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill;font-style:italic;font-stretch:normal;font-variant:normal"><textPath
+           xlink:href="#path9"
+           id="textPath12">survivor</textPath></text>
+    </g>
+  </g>
+  <path
+     d="M 27.50013,0 A 27.499996,27.499996 0 0 0 0,27.50013 27.499996,27.499996 0 0 0 27.50013,54.999744 27.499996,27.499996 0 0 0 54.999744,27.50013 27.499996,27.499996 0 0 0 27.50013,0 Z m 0,5.4999227 A 22,22 0 0 1 49.499821,27.50013 22,22 0 0 1 27.50013,49.499821 22,22 0 0 1 5.4999227,27.50013 22,22 0 0 1 27.50013,5.4999227 Z"
+     style="display:inline;opacity:1;fill:#000000;fill-opacity:0.5;stroke:none;stroke-linejoin:round;paint-order:stroke markers fill"
+     id="path8"
+     inkscape:label="crunch-ring"
+     sodipodi:insensitive="true" />
+  <path
+     d="M 0,0 V 27.50013 A 27.499996,27.499996 0 0 1 27.50013,0 Z M 27.50013,0 A 27.499996,27.499996 0 0 1 54.999744,27.50013 V 0 Z M 54.999744,27.50013 A 27.499996,27.499996 0 0 1 27.50013,54.999744 H 54.999744 Z M 27.50013,54.999744 A 27.499996,27.499996 0 0 1 0,27.50013 v 27.499614 z"
+     style="display:inline;opacity:1;fill:#000000;stroke:#ff0000;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"
+     id="path7"
+     inkscape:label="full-outline"
+     sodipodi:insensitive="true" />
+</svg>
