@@ -25,15 +25,15 @@
      inkscape:deskcolor="#1f1f1f"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="2.9297312"
-     inkscape:cx="84.820068"
-     inkscape:cy="107.17707"
+     inkscape:zoom="3.468447"
+     inkscape:cx="103.93701"
+     inkscape:cy="103.79285"
      inkscape:window-width="1534"
-     inkscape:window-height="935"
+     inkscape:window-height="939"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1">
+     inkscape:current-layer="layer2">
     <inkscape:grid
        id="grid1"
        units="mm"
@@ -52,6 +52,30 @@
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <linearGradient
+       id="linearGradient6"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#cccccc;stop-opacity:1;"
+         offset="0"
+         id="stop6" />
+      <stop
+         style="stop-color:#cccccc;stop-opacity:0;"
+         offset="1"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#b4b4b4;stop-opacity:1;"
+         offset="0"
+         id="stop5" />
+      <stop
+         style="stop-color:#cccccc;stop-opacity:1;"
+         offset="0.50969905"
+         id="stop4" />
+    </linearGradient>
     <rect
        x="41.574802"
        y="72.755903"
@@ -88,6 +112,24 @@
        width="138.41637"
        height="64.788728"
        id="rect4" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient4"
+       x1="27.50013"
+       y1="39.943558"
+       x2="27.50013"
+       y2="11.515419"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6"
+       id="linearGradient7"
+       x1="27.50013"
+       y1="39.943466"
+       x2="27.50013"
+       y2="11.515518"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <rect
      style="display:inline;opacity:1;fill:#000000;stroke:none;stroke-width:1;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"
@@ -115,6 +157,11 @@
        style="fill:#ffffff;stroke:#cccccc;stroke-width:1.6062;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:stroke markers fill"
        d="m 27.50013,8.9263021 c -2.942601,-10e-8 -13.379407,-1.6889281 -13.379407,1.0610713 0,0 -2.926842,8.7478206 -1.334439,20.5187846 1.592404,11.770964 7.322039,17.656446 14.713706,17.656446 7.391666,0 13.170369,-5.885482 14.713705,-17.656446 1.543336,-11.770964 -1.254308,-20.5991876 -1.254308,-20.5991876 0,-2.7499998 -10.516656,-0.9806682 -13.459257,-0.9806683 z"
        sodipodi:nodetypes="zszzzsz" />
+    <path
+       id="path2"
+       style="fill:url(#linearGradient7);stroke:url(#linearGradient4);stroke-width:0.81307683;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:normal;fill-opacity:1"
+       d="m 27.50013,9.9068054 c -5.885622,1.65e-4 -10.655837,-2.1872674 -11.771352,1.0130656 -1.115515,3.200333 -2.034484,9.125589 -2.036084,13.70071 0,0 0.447082,9.791756 2.807495,13.879324 1.360728,2.356396 6.120418,3.777217 6.120418,3.777217 2.129158,0.0988 2.129523,-1.027232 4.879523,-1.027232 2.75,0 2.749812,1.126032 4.87897,1.027232 0,0 4.760243,-1.420821 6.120971,-3.777217 2.360413,-4.087568 2.807495,-13.879324 2.807495,-13.879324 C 41.305966,20.04546 40.391184,14.053484 39.270929,10.919871 38.150674,7.7862575 33.385752,9.9066404 27.50013,9.9068054 Z"
+       sodipodi:nodetypes="zzcscscsczz" />
     <ellipse
        style="fill:#808080;stroke:none;stroke-width:1.027;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:stroke markers fill"
        id="path3"
@@ -122,11 +169,6 @@
        cy="40.427185"
        rx="2.7185659"
        ry="0.82281238" />
-    <path
-       id="path2"
-       style="fill:none;stroke:#cccccc;stroke-width:0.813267;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:stroke markers fill"
-       d="m 27.50013,9.9068054 c -5.885622,1.65e-4 -10.655837,-2.1872674 -11.771352,1.0130656 -1.115515,3.200333 -2.034484,9.125589 -2.036084,13.70071 0,0 0.447082,9.791756 2.807495,13.879324 1.360728,2.356396 6.120418,3.777217 6.120418,3.777217 2.129158,0.0988 2.129523,-1.027232 4.879523,-1.027232 2.75,0 2.749812,1.126032 4.87897,1.027232 0,0 4.760243,-1.420821 6.120971,-3.777217 2.360413,-4.087568 2.807495,-13.879324 2.807495,-13.879324 C 41.305966,20.04546 40.391184,14.053484 39.270929,10.919871 38.150674,7.7862575 33.385752,9.9066404 27.50013,9.9068054 Z"
-       sodipodi:nodetypes="zzcscscsczz" />
     <rect
        style="fill:#808080;stroke:none;stroke-width:1.6062;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:stroke markers fill"
        id="rect5"
@@ -135,6 +177,11 @@
        x="24.557249"
        y="5.6444321"
        ry="5.9008576e-06" />
+    <path
+       id="path10"
+       style="fill:none;stroke:url(#linearGradient4);stroke-width:0.81307683;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:normal;fill-opacity:1"
+       d="m 27.50013,9.9068054 c -5.885622,1.65e-4 -10.655837,-2.1872674 -11.771352,1.0130656 -1.115515,3.200333 -2.034484,9.125589 -2.036084,13.70071 0,0 0.447082,9.791756 2.807495,13.879324 1.360728,2.356396 6.120418,3.777217 6.120418,3.777217 2.129158,0.0988 2.129523,-1.027232 4.879523,-1.027232 2.75,0 2.749812,1.126032 4.87897,1.027232 0,0 4.760243,-1.420821 6.120971,-3.777217 2.360413,-4.087568 2.807495,-13.879324 2.807495,-13.879324 C 41.305966,20.04546 40.391184,14.053484 39.270929,10.919871 38.150674,7.7862575 33.385752,9.9066404 27.50013,9.9068054 Z"
+       sodipodi:nodetypes="zzcscscsczz" />
   </g>
   <g
      inkscape:label="text"
@@ -179,7 +226,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48px;line-height:1.1;font-family:'DejaVu Serif';-inkscape-font-specification:'DejaVu Serif Bold';letter-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect13);display:inline;fill:#ffd42a;stroke:none;stroke-width:3.77953;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke markers fill"><tspan
            x="41.574219"
            y="111.62461"
-           id="tspan2">PISS</tspan></text>
+           id="tspan1">PISS</tspan></text>
     </g>
     <path
        id="text2"
